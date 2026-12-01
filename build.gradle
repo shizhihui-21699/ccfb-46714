@@ -1,0 +1,49 @@
+plugins {
+    id 'java'
+    id 'application'
+}
+
+group = 'com.forestfarm'
+version = '1.0.0'
+
+repositories {
+    mavenLocal()
+    mavenCentral()
+}
+
+java {
+    sourceCompatibility = JavaVersion.VERSION_17
+    targetCompatibility = JavaVersion.VERSION_17
+}
+
+dependencies {
+    implementation 'com.fasterxml.jackson.core:jackson-databind:2.18.3'
+
+    testImplementation 'org.junit.jupiter:junit-jupiter:5.11.3'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher:1.11.3'
+}
+
+test {
+    useJUnitPlatform()
+    // 数据驱动测试读取仓库根目录下 data/ 中的国标核对数据
+    workingDir = projectDir
+    testLogging {
+        events 'passed', 'skipped', 'failed'
+        showStandardStreams = false
+    }
+}
+
+application {
+    mainClass = 'com.forestfarm.timber.cli.ManifestCli'
+}
+
+// `gradle run` 时以项目根为工作目录，便于直接读取 config/ 与 samples/
+tasks.withType(JavaExec).configureEach {
+    workingDir = projectDir
+}
+
+tasks.named('jar') {
+    manifest {
+        attributes 'Main-Class': 'com.forestfarm.timber.cli.ManifestCli'
+    }
+}

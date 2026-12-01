@@ -1,0 +1,126 @@
+{
+  "truckNo": "CL-20261202-07",
+  "yard": "三号楞场",
+  "scaler": "王建国",
+  "date": "2026-12-02",
+  "remark": "早班第7车：杉木/马尾松/落叶松/栎木/桦木/杨木混装，弯曲与腐朽已现场检量上报。",
+  "logs": [
+    {
+      "logId": "L001",
+      "speciesCode": "SHANMU",
+      "shortDiameterCm": 18.2,
+      "longDiameterCm": 18.6,
+      "lengthM": 4.0,
+      "defects": null,
+      "note": "断面近圆，无明显缺陷"
+    },
+    {
+      "logId": "L002",
+      "speciesCode": "MAWEISONG",
+      "shortDiameterCm": 20.3,
+      "longDiameterCm": 21.1,
+      "lengthM": 4.17,
+      "defects": null,
+      "note": "材长4.17m，按本场规则进级后尾数舍掉"
+    },
+    {
+      "logId": "L003",
+      "speciesCode": "LUOYESONG",
+      "shortDiameterCm": 16.0,
+      "longDiameterCm": 20.4,
+      "lengthM": 6.0,
+      "defects": { "archCm": 18, "innerLengthCm": 600 },
+      "note": "椭圆形断面长短径差4.4cm取平均；弯曲率3.0%卡二等限度"
+    },
+    {
+      "logId": "L004",
+      "speciesCode": "SHANMU",
+      "shortDiameterCm": 22.0,
+      "longDiameterCm": 22.0,
+      "lengthM": 3.85,
+      "defects": { "heartRotDiameterCm": 8.8 },
+      "note": "小头心腐直径8.8cm，占检尺径40%卡二等限度"
+    },
+    {
+      "logId": "L005",
+      "speciesCode": "LIMU",
+      "shortDiameterCm": 30.0,
+      "longDiameterCm": 31.0,
+      "lengthM": 5.2,
+      "defects": { "archCm": 90, "innerLengthCm": 1500 },
+      "note": "栎木弯曲率6.0%卡三等限度"
+    },
+    {
+      "logId": "L006",
+      "speciesCode": "YANGMU",
+      "shortDiameterCm": 24.5,
+      "longDiameterCm": 24.5,
+      "lengthM": 2.6,
+      "defects": { "heartRotDiameterCm": 15.0 },
+      "note": "杨木心腐62.5%超过三等限度，应评等外"
+    },
+    {
+      "logId": "L007",
+      "speciesCode": "HUAMU",
+      "shortDiameterCm": 12.4,
+      "longDiameterCm": 12.4,
+      "lengthM": 2.0,
+      "defects": null,
+      "note": "12.4cm按1cm进级舍为12cm，小径公式"
+    },
+    {
+      "logId": "L008",
+      "speciesCode": "SHANMU",
+      "shortDiameterCm": 13.5,
+      "longDiameterCm": 13.5,
+      "lengthM": 2.4,
+      "defects": null,
+      "note": "直径13.5cm按标准明确规定进为14cm"
+    },
+    {
+      "logId": "L009",
+      "speciesCode": "MAWEISONG",
+      "shortDiameterCm": 40.0,
+      "longDiameterCm": 44.0,
+      "lengthM": 8.0,
+      "defects": { "edgeRotDepthCm": 4.2, "edgeArcHalf": false },
+      "note": "长短径平均42cm；边腐深度4.2cm占检尺径10%卡二等"
+    },
+    {
+      "logId": "L010",
+      "speciesCode": "LIMU",
+      "shortDiameterCm": 28.0,
+      "longDiameterCm": 30.0,
+      "lengthM": 4.4,
+      "defects": { "heartRotDiameterCm": 12.0, "edgeRotDepthCm": 3.0 },
+      "note": "长短径差正好2cm取平均29进为30；心腐40%与边腐10%同属二等，并发再降三等"
+    },
+    {
+      "logId": "L011",
+      "speciesCode": "YANGMU",
+      "shortDiameterCm": 8.0,
+      "longDiameterCm": 8.0,
+      "lengthM": 1.6,
+      "defects": null,
+      "note": "1.6m短原木（0.2m长级整级），走短原木公式"
+    },
+    {
+      "logId": "L012",
+      "speciesCode": "LUOYESONG",
+      "shortDiameterCm": 52.0,
+      "longDiameterCm": 52.0,
+      "lengthM": 12.4,
+      "defects": null,
+      "note": "12.4m长原木，走长原木公式"
+    },
+    {
+      "logId": "L013",
+      "speciesCode": "YANGMU",
+      "shortDiameterCm": 3.4,
+      "longDiameterCm": 3.4,
+      "lengthM": 2.2,
+      "defects": null,
+      "note": "短径3.4进级为3cm，低于国标4cm下限，转人工处理"
+    }
+  ]
+}

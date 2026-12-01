@@ -1,0 +1,33 @@
+{
+  "version": "扣尺口径示例：在 GB/T 143 降等阶梯基础上，对心腐按腐朽调整圆面积占检尺径断面的比例 (d_rot/D)^2 扣减结算材积",
+  "combineHeartAndEdgeRotDowngrade": true,
+  "applyRotAreaDeduction": true,
+  "maxDeductionRate": 0.80,
+  "bend": {
+    "metric": "最大弯曲拱高 h / 内曲水平长 l × 100%",
+    "bands": [
+      { "upToPercent": 1.5, "grade": "一等" },
+      { "upToPercent": 3.0, "grade": "二等" },
+      { "upToPercent": 6.0, "grade": "三等" },
+      { "upToPercent": 100.0, "grade": "等外" }
+    ]
+  },
+  "heartRot": {
+    "metric": "心腐调整圆直径 / 检尺径 D × 100%",
+    "bands": [
+      { "upToPercent": 0.0, "grade": "一等" },
+      { "upToPercent": 40.0, "grade": "二等" },
+      { "upToPercent": 60.0, "grade": "三等" },
+      { "upToPercent": 100.0, "grade": "等外" }
+    ]
+  },
+  "edgeRot": {
+    "metric": "边材腐朽最大径向深度 / 检尺径 D × 100%",
+    "bands": [
+      { "upToPercent": 0.0, "grade": "一等" },
+      { "upToPercent": 10.0, "grade": "二等" },
+      { "upToPercent": 20.0, "grade": "三等" },
+      { "upToPercent": 100.0, "grade": "等外" }
+    ]
+  }
+}

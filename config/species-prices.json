@@ -1,0 +1,26 @@
+{
+  "version": "sample-price-book-v1（示例价格，单位：元/m³，正式使用时由林场价格科替换）",
+  "currency": "CNY",
+  "priceUnit": "元/m³",
+  "species": [
+    { "code": "SHANMU",  "name": "杉木",   "group": "CONIFER",    "prices": { "一等": 1250, "二等": 1020, "三等": 780, "等外": 450 } },
+    { "code": "MAWEISONG","name": "马尾松", "group": "CONIFER",    "prices": { "一等": 1180, "二等": 960,  "三等": 720, "等外": 400 } },
+    { "code": "LUOYESONG","name": "落叶松", "group": "CONIFER",    "prices": { "一等": 1320, "二等": 1080, "三等": 820, "等外": 480 } },
+    { "code": "HONGSONG", "name": "红松",   "group": "CONIFER",    "prices": { "一等": 1800, "二等": 1500, "三等": 1100,"等外": 600 } },
+    { "code": "ZHANGZISONG","name": "樟子松","group": "CONIFER",   "prices": { "一等": 1500, "二等": 1250, "三等": 950, "等外": 550 } },
+    { "code": "YUNSHAN",  "name": "云杉",   "group": "CONIFER",    "prices": { "一等": 1400, "二等": 1150, "三等": 880, "等外": 500 } },
+    { "code": "LENGSHAN", "name": "冷杉",   "group": "CONIFER",    "prices": { "一等": 1200, "二等": 980,  "三等": 740, "等外": 420 } },
+    { "code": "LIMU",     "name": "栎木(柞木)", "group": "BROADLEAF", "prices": { "一等": 1600, "二等": 1300, "三等": 980, "等外": 520 } },
+    { "code": "HUAMU",    "name": "桦木",   "group": "BROADLEAF",  "prices": { "一等": 1100, "二等": 900,  "三等": 680, "等外": 380 } },
+    { "code": "YANGMU",   "name": "杨木",   "group": "BROADLEAF",  "prices": { "一等": 850,  "二等": 700,  "三等": 520, "等外": 300 } },
+    { "code": "FENGXIANG","name": "枫香",   "group": "BROADLEAF",  "prices": { "一等": 1000, "二等": 820,  "三等": 600, "等外": 350 } },
+    { "code": "DUANMU",   "name": "椴木",   "group": "BROADLEAF",  "prices": { "一等": 1200, "二等": 980,  "三等": 750, "等外": 420 } },
+    { "code": "SHUIQULIU","name": "水曲柳", "group": "BROADLEAF",  "prices": { "一等": 2200, "二等": 1800, "三等": 1300,"等外": 700 } },
+    { "code": "ZAMU",     "name": "杂木",   "group": "BROADLEAF",  "prices": { "一等": 600,  "二等": 480,  "三等": 360, "等外": 220 } }
+  ],
+  "groupDefaultPrices": {
+    "CONIFER":    { "一等": 1100, "二等": 900, "三等": 700, "等外": 400 },
+    "BROADLEAF":  { "一等": 900,  "二等": 750, "三等": 560, "等外": 320 }
+  },
+  "globalDefaultPrices": { "一等": 800, "二等": 650, "三等": 480, "等外": 280 }
+}

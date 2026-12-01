@@ -16,3 +16,17 @@ node_modules/
 __pycache__/
 .venv/
 venv/
+
+# Java / Gradle
+.gradle/
+build/
+bin/
+*.class
+*.jar
+!gradle/wrapper/gradle-wrapper.jar
+hs_err_pid*
+
+# 检尺服务运行产物（根目录临时码单；samples/ 下的示例文件保留入库）
+/out/
+/*.sheet.json
+/码单*.csv

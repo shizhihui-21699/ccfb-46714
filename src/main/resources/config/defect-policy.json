@@ -1,0 +1,33 @@
+{
+  "version": "GB/T 143-2006 表1 缺陷允许限度（国有林场检尺分等默认口径，可按本场合同调整）",
+  "combineHeartAndEdgeRotDowngrade": true,
+  "applyRotAreaDeduction": false,
+  "maxDeductionRate": 0.80,
+  "bend": {
+    "metric": "最大弯曲拱高 h / 内曲水平长 l × 100%",
+    "bands": [
+      { "upToPercent": 1.5, "grade": "一等" },
+      { "upToPercent": 3.0, "grade": "二等" },
+      { "upToPercent": 6.0, "grade": "三等" },
+      { "upToPercent": 100.0, "grade": "等外" }
+    ]
+  },
+  "heartRot": {
+    "metric": "心腐调整圆直径 / 检尺径 D × 100%（小头断面一等不允许心腐；一等大头限15%按原木两端分别检量的合同约定处理）",
+    "bands": [
+      { "upToPercent": 0.0, "grade": "一等" },
+      { "upToPercent": 40.0, "grade": "二等" },
+      { "upToPercent": 60.0, "grade": "三等" },
+      { "upToPercent": 100.0, "grade": "等外" }
+    ]
+  },
+  "edgeRot": {
+    "metric": "边材腐朽最大径向深度 / 检尺径 D × 100%（腐朽弧长不超过断面周长一半时，深度按二分之一计）",
+    "bands": [
+      { "upToPercent": 0.0, "grade": "一等" },
+      { "upToPercent": 10.0, "grade": "二等" },
+      { "upToPercent": 20.0, "grade": "三等" },
+      { "upToPercent": 100.0, "grade": "等外" }
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "logId": "L010",
+  "speciesCode": "LIMU",
+  "shortDiameterCm": 28.0,
+  "longDiameterCm": 30.0,
+  "lengthM": 4.4,
+  "defects": {
+    "heartRotDiameterCm": 12.0,
+    "edgeRotDepthCm": 3.0
+  },
+  "note": "栎木：长短径差2cm取平均29→进级30；心腐40%、边腐10%同属二等，并发降三等"
+}
